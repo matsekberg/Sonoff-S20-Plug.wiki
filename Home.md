@@ -21,7 +21,7 @@ https://github.com/davidmpye/Sonoff-Touch-MQTT
 ## Flashing
 
 Flashed in Arduino IDE with these parameters:
-* Board:       Generic ESP8285 Module
+* Board:       Generic ESP8266 Module
 * Flash size:  4M (1M SPIFFS)
 
 If flashing OTA, select the port corresponding to the device you want to flash. When uploading enter the password "UPDATE_PW" when requested to.  
