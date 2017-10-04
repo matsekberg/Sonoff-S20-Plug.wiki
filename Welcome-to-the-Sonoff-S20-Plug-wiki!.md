@@ -1,5 +1,3 @@
-# Welcome to the Sonoff-S20-Plug wiki!
-
 Firmware to use a Sonoff S20 device as a remote relay with MQTT and WiFi capabilities.
 
 !!! WORK IN PROGRESS !!!
